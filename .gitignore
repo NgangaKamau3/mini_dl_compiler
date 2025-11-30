@@ -1,0 +1,57 @@
+medium_article.md 
+goal.md
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# OS-specific files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Compiled output
+*.o
+*.a
+*.out
+*.exe
